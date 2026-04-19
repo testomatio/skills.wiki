@@ -1,4 +1,4 @@
 - [Michael Bodnarchuk](https://github.com/davert) [CTO/visioner]
 - [Oleksandr Pelykh](https://github.com/olexandr13) [dev/QA/PM]
 - [Vitalii Mykhailiuk](https://github.com/mykhailiukVitalii) [dev/QA]
-- [Denys Kuchma](https://github.com/DenysKuchma) [dev/qa]
+- [Denys Kuchma](https://github.com/DenysKuchma) [dev]
