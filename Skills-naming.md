@@ -1,6 +1,6 @@
 🟢 automate-test-cases
 
-🔴 automation-coverage > e2e-test-coverage-mapping
+🔴 ~automation-coverage~ > e2e-test-coverage-mapping
 
 🟡 automation-debug-tests > debug-failed-autotests
 
