@@ -6,28 +6,26 @@ automation-debug-tests
 
 explorbot-fundamentals
 
-explorbot-plan
+🟢 explorbot-plan
 
-explorbot-setup
+🟢 explorbot-setup
 
 🟡 find-duplicate-cases > find-duplicate-**test**-cases
 
 🟡 generate-cases > qa-generate-test-cases
 
-improve-test-cases
+🟢 improve-test-cases
 
 🟡 manual-coverage – not clear
 
-🔴 pr-diff – not clear
+🔴 pr-diff > pull-request-diff-analyzer
 
-project-scan
+🔴 project-scan
 
 🟡 reporter-setup > testrun-reporter-setup
 
-🟡 sync-cases > sync-test-cases-with-tms
+🟡 sync-cases > sync-test-cases-tms
 
 🟡 testomatio-flow > testing-flow
 
-testomatio-mcp
-
-🔴🟠🟡🟢🔵🟣
+🟢 testomatio-mcp
