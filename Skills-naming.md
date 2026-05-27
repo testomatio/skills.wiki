@@ -1,6 +1,6 @@
 automate-test-cases
-🔴 automation-coverage –  not clear what id does
-automation-debug-tests
+🔴 automation-coverage –  not clear what id does\
+automation-debug-tests\
 explorbot-fundamentals
 explorbot-plan
 explorbot-setup
