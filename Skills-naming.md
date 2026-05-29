@@ -1,8 +1,8 @@
-🟢 automate-test-cases
+🟢 automate-test-cases > automate-manual-test-cases
 
 🔴 automation-coverage > e2e-test-coverage-mapping
 
-🟡 automation-debug-tests > debug-failed-autotests
+🟡 automation-debug-tests > debug-fix-failed-flaky-autotests
 
 explorbot-fundamentals
 
@@ -12,20 +12,20 @@ explorbot-fundamentals
 
 🟡 find-duplicate-cases > detect-duplicate-**test**-cases
 
-🟡 generate-cases > qa-generate-test-cases
+🟡 generate-cases > qa-write-test-cases
 
 🟢 improve-test-cases
 
-🟡 manual-coverage > manual-tests-to-code-coverage
+🟡 manual-coverage > qa-manual-tests-to-code-coverage
 
 🔴 pr-diff > pull-request-diff-analyzer
 
 🔴 project-scan > scan-automation-project
 
-🟡 reporter-setup > setup-testomatio-reporter
+🟡 reporter-setup > `qa-e2e-tests-reporting`
 
 🟡 sync-cases > sync-test-cases-with-tms
 
-🟡 testomatio-flow > orchestrate-testing-workflow
+🟡 testomatio-flow > orchestrate-testing-workflow (add "qa"), options: `senior-qa-testing-workflow`
 
 🟢 testomatio-mcp
