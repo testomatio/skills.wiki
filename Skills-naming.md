@@ -10,7 +10,7 @@ explorbot-fundamentals
 
 🟢 explorbot-setup
 
-🟡 find-duplicate-cases > detect-duplicate-**test**-cases
+🟡 find-duplicate-cases > detect-duplicate-test-cases
 
 🟡 generate-cases > qa-write-test-cases
 
@@ -22,10 +22,10 @@ explorbot-fundamentals
 
 🔴 project-scan > scan-automation-project
 
-🟡 reporter-setup > `qa-e2e-tests-reporting`
+🟡 reporter-setup > qa-e2e-tests-reporting
 
 🟡 sync-cases > sync-test-cases-with-tms
 
-🟡 testomatio-flow > orchestrate-testing-workflow (add "qa"), options: `senior-qa-testing-workflow`
+🟡 testomatio-flow > senior-qa-testing-workflow
 
 🟢 testomatio-mcp
