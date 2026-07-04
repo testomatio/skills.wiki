@@ -1,4 +1,4 @@
-Requirements & Planning
+📋 Requirements & Planning
 - review requirements
 - write requirements
 - write acceptance criteria
@@ -10,7 +10,7 @@ Requirements & Planning
 - shift left
 - estimating
 
-Project context sources
+🗂️ Project context sources
 - docs (readme, wiki, confluence, etc.)
 - codebase (source code, multiple repos, app/tests)
 - existing test cases (Testomat.io, etc.)
@@ -23,18 +23,18 @@ Project context sources
 - standards
 - branching strategy
 
-Development
+💻 Development
 - force TDD
 - code review
 - static code analysis
 - unit/integration tests
 - map code (MR/PR) to requirements and test cases (to find implementation gaps before "testing")
 
-Design
+🎨 Design
 - design review
 - compare: design vs requirements vs implemented code (PR/MR) vs test cases
 
-Test design
+✍️ Test design
 - write check-list
 - write test cases
 - improve test cases
@@ -50,7 +50,7 @@ Test design
 - define and remove obsolete tests
 - update tests after requirements/code changes
 
-Testing
+🧪 Testing
 - scope, regression
 - levels (pyramid)
 - what to automate
@@ -59,12 +59,12 @@ Testing
 - report bugs (duplicate detection, prioritization, severity)
 - failures clustering
 
-Reporting/metrics
+📊 Reporting/metrics
 - analyze existing bugs
 - reporting testruns/notifications
 - metrics (e.g. defects per feature, defects per release, feature release time)
 
-Test automation
+🤖 Test automation
 - automate test cases
 - Page Object Model (POM)
 - healing failed/flaky
@@ -75,13 +75,13 @@ Test automation
 - secrets and test data management
 - selecting locators
 
-CI/CD
+🚀 CI/CD
 - setup CI/CD
 - optimize
 - parallelize/shard
 - set quality gates
 - bind to development pipeline
 
-Release
+📦 Release
 - release strategy
 - environments and scopes
