@@ -9,6 +9,7 @@
 - define DOR, DOD
 - shift left
 - estimating
+- test cases review
 
 🗂️ Project context sources
 - docs (readme, wiki, confluence, etc.)
@@ -85,3 +86,9 @@
 📦 Release
 - release strategy
 - environments and scopes
+
+🚫 Bad practices
+- testing start when feature is ready (too late)
+- test data: generated over hardcoded
+- sleep in automated tests
+...
