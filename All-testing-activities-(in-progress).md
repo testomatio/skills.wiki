@@ -64,6 +64,7 @@
 - analyze existing bugs
 - reporting testruns/notifications
 - metrics (e.g. defects per feature, defects per release, feature release time)
+... MORE analytics
 
 🤖 Test automation
 - automate test cases
