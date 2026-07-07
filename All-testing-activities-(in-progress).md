@@ -75,6 +75,8 @@
 - explorbot
 - secrets and test data management
 - selecting locators
+- setup git rules (protected branch, code review etc)
+- setup linter/formatter
 
 🚀 CI/CD
 - setup CI/CD
