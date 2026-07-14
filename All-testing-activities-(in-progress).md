@@ -115,7 +115,7 @@
 
 1. Analysis & Planning
 - gather context
-- requirements
+- requirements analysis
 - test strategy/plan
 - scope, test levels
 
@@ -125,10 +125,10 @@
 
 3. Test Execution, Automation
 
-4. Reporting, Metrics, Release, Analytics
+4. Reporting, CI/CD & Quality gates
+(move from manual execution to automation, )
 
-5. CI/CD & Quality gates
-
+5. Metrics, Release, Analytics
 
 
 <img width="1280" height="739" alt="image" src="https://github.com/user-attachments/assets/13dd2ec0-5b80-4ca3-aacc-fc914538da8b" />
