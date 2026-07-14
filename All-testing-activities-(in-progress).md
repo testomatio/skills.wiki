@@ -126,7 +126,6 @@
 3. Test Execution, Automation
 
 4. Reporting, CI/CD & Quality gates
-(move from manual execution to automation, )
 
 5. Metrics, Release, Analytics
 
