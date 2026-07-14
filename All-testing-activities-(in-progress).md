@@ -119,7 +119,7 @@
 - test strategy/plan
 - scope, test levels
 
-2. Test Design
+2. Test Design (Management)
 - test cases
 - check-list
 
