@@ -64,7 +64,22 @@
 - analyze existing bugs
 - reporting testruns/notifications
 - metrics (e.g. defects per feature, defects per release, feature release time)
-... MORE analytics
+- pass/fail trends over time
+- flakiness rate, top flaky tests
+- defect density, defect age, reopen rate
+- defect leakage / escaped defects (found in prod vs caught before)
+- time to detect / time to fix
+- coverage metrics: requirements coverage, code coverage, automation coverage %
+- automation progress (manual vs automated ratio)
+- test execution time trends, slowest tests
+- run duration / CI cost per run
+- test case effectiveness (defects found per test, tests that never fail)
+- root cause breakdown (product bug vs test bug vs environment)
+- regression cycle burndown
+- compare runs across branches, releases, environments
+- executive summaries for stakeholders
+- test debt: obsolete, skipped, quarantined tests count
+- risk-based analytics (predict what to test from change history)
 
 🤖 Test automation
 - automate test cases
@@ -95,3 +110,21 @@
 - test data: generated over hardcoded
 - sleep in automated tests
 ...
+
+## Phases
+
+1. Analysis & Planning
+- gather context
+- requirements
+- test strategy/plan
+- scope, test levels
+
+2. Test Design
+- test cases
+- check-list
+
+3. Test Execution, Automation
+
+4. CI/CD
+
+5. Reporting, Metrics, Release, Analytics
