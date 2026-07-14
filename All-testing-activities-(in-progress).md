@@ -125,6 +125,9 @@
 
 3. Test Execution, Automation
 
-4. CI/CD
+4. CI/CD & Quality gates
 
 5. Reporting, Metrics, Release, Analytics
+
+<img width="1280" height="739" alt="image" src="https://github.com/user-attachments/assets/13dd2ec0-5b80-4ca3-aacc-fc914538da8b" />
+
