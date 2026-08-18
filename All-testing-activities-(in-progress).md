@@ -1,15 +1,16 @@
 📋 Requirements & Planning
-- review requirements
-- write requirements
-- write acceptance criteria
-- foresee edge cases
-- risk analysis
-- test strategy
-- test plan
-- define DOR, DOD
-- shift left
-- estimating
-- test cases review
+🔴🟠🟡🟢🔵🟣
+- review requirements (🟢 +skill)
+- write requirements (🟡 need skill)
+- write acceptance criteria (🟡 need skill)
+- foresee edge cases (⚪ - no need)
+- risk analysis (? likely no need)
+- test strategy (⚪, no need, too vague)
+- test plan (⚪, no need, too context dependent)
+- define DOR, DOD (need to test)
+- shift left (?)
+- estimating (likely no need)
+- test cases review (?)
 
 🗂️ Project context sources
 - docs (readme, wiki, confluence, etc.)
