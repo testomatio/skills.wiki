@@ -13,7 +13,7 @@
 - test cases review (?)
 
 🗂️ Project context sources
-- docs (readme, wiki, confluence, etc.)
+- docs (readme, wiki, confluence, etc.) (need skill, 
 - codebase (source code, multiple repos, app/tests)
 - existing test cases (Testomat.io, etc.)
 - design (figma, miro, etc.)
