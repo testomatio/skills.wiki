@@ -1,5 +1,5 @@
 📋 Requirements & Planning
-🔴🟠🟡🟢🔵🟣
+
 - review requirements (🟢 +skill)
 - write requirements (🟡 need skill)
 - write acceptance criteria (🟡 need skill)
