@@ -13,10 +13,10 @@
 - test cases review (?)
 
 🗂️ Project context sources
-- docs (readme, wiki, confluence, etc.) (need skill, 
-- codebase (source code, multiple repos, app/tests)
-- existing test cases (Testomat.io, etc.)
-- design (figma, miro, etc.)
+- docs (readme, wiki, confluence, etc.) (🟡 need skill)
+- codebase (source code, multiple repos, app/tests) (🟡 need skill)
+- existing test cases (Testomat.io, etc.) (🟡 need skill)
+- design (figma, miro, etc.) (🟡 need skill)
 - architecture
 - diagrams/maps
 - app links
@@ -27,8 +27,8 @@
 
 💻 Development
 - force TDD
-- code review
-- static code analysis
+- code review (🟡 need skill)
+- static code analysis (🟡 need skill)
 - unit/integration tests
 - map code (MR/PR) to requirements and test cases (to find implementation gaps before "testing")
 
@@ -37,10 +37,10 @@
 - compare: design vs requirements vs implemented code (PR/MR) vs test cases
 
 ✍️ Test design
-- write check-list
-- write test cases
+- write check-list (🟢 +skill)
+- write test cases (🟢 +skill)
 - improve test cases
-- deduplication
+- deduplication (🟢 +skill)
 - coverage gaps
 - non-functional tests
 - security tests
@@ -54,7 +54,7 @@
 
 🧪 Testing
 - scope, regression
-- levels (pyramid)
+- levels (pyramid) (🟡 need skill)
 - what to automate
 - quality gates
 - ISO standards
@@ -83,20 +83,20 @@
 - risk-based analytics (predict what to test from change history)
 
 🤖 Test automation
-- automate test cases
+- automate test cases (🟢 +skill)
 - Page Object Model (POM)
-- healing failed/flaky
+- healing failed/flaky (🟢 +skill)
 - refactoring
 - make tests look like scenario (list of clear steps), not like code sheet
 - framework migration
-- explorbot
+- explorbot (🟢 +skill)
 - secrets and test data management
 - selecting locators
 - setup git rules (protected branch, code review etc)
 - setup linter/formatter
 
 🚀 CI/CD
-- setup CI/CD
+- setup CI/CD (🟢 +skill) (🟡 needs testing)
 - optimize
 - parallelize/shard
 - set quality gates
